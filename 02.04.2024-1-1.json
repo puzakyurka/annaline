@@ -1,0 +1,25 @@
+{
+    "name": "Yvonne Lawson",
+    "age": 45,
+    "address": {
+        "street": "Herring Valleys",
+        "city": "North Brianville",
+        "state": "Georgia",
+        "zip": "40063"
+    },
+    "contact": {
+        "phone": "5406841991",
+        "servicePhone": "800283960"
+    },
+    "birthday": "1980-03-09",
+    "ip": "70.184.66.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly behind figure current. Enjoy middle sell pretty. Camera free theory office.",
+        "bio": "Strategy listen have. End site management natural college. Month type huge fine.\nExpect create report camera kitchen middle. Skin team body. Management major do despite question."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
