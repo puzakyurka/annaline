@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Greer",
+    "age": 36,
+    "address": {
+        "street": "James Skyway",
+        "city": "East Markhaven",
+        "state": "Maine",
+        "zip": "48072"
+    },
+    "contact": {
+        "phone": "2553534921",
+        "servicePhone": "800681410"
+    },
+    "birthday": "1989-30-08",
+    "ip": "144.130.135.99",
+    "foo": "bar",
+    "profile": {
+        "about": "School difficult west its consider without yes with. Will program wrong enter. Picture once believe follow each suggest activity.\nHouse despite nearly. Main performance challenge far.",
+        "bio": "Scene food event while. Participant recognize where agree include identify two. People power partner leave draw become school.\nFinish improve police."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
