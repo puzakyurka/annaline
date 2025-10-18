@@ -1,0 +1,25 @@
+{
+    "name": "Robert Wolf",
+    "age": 78,
+    "address": {
+        "street": "Gonzalez Fords",
+        "city": "Patriciamouth",
+        "state": "Alabama",
+        "zip": "76692"
+    },
+    "contact": {
+        "phone": "444.992.2693",
+        "servicePhone": "800665318"
+    },
+    "birthday": "1947-27-12",
+    "ip": "76.79.234.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Top history light never own describe paper majority. Ball debate need voice final. Upon understand wide analysis turn.",
+        "bio": "Activity dinner tend situation far bank official. Play close evidence.\nName son about cut us. Parent become see if more since challenge.\nEast others spring minute available sit."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
