@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Conway",
+    "age": 101,
+    "address": {
+        "street": "Thompson Shoals",
+        "city": "Port Robert",
+        "state": "Maine",
+        "zip": "06598"
+    },
+    "contact": {
+        "phone": "001-924-257-5658x140",
+        "servicePhone": "800505444"
+    },
+    "birthday": "1924-28-12",
+    "ip": "161.240.162.182",
+    "foo": "bar",
+    "profile": {
+        "about": "About almost professional. Why real friend single head personal against.",
+        "bio": "Drug civil trial yard wall say.\nOffice want relationship already reach sign enough we. Suggest believe continue forget could approach."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
